@@ -1,12 +1,11 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg"><img src="assets/signature-light.svg" width="100%" alt="Dhia, written in Christmas lights with falling snow"></picture>
+<img src="assets/hero.svg" width="100%" alt="Dhia, developer in Algeria. Python, JavaScript, Discord, AI. 2026">
 
-# Tools for Algeria and for Discord communities 🎄
+# Less busywork. More building.
 
-I'm **Dhia**. I build with Python and JavaScript: a prospecting dashboard for Algerian businesses, and a Discord bot with its own identity and economy system.
+I turn repetitive jobs into tools: **finding and following up with leads**, and **running a Discord community**.
 
-<p dir="rtl">أنا ضياء، أبني أدوات بلغتي Python وJavaScript: لوحة للبحث عن العملاء في الجزائر، وبوت ديسكورد بنظام هويات واقتصاد.</p>
+<a href="https://github.com/dia0didi18-arch/dz-lead-finder"><img src="assets/leads.svg" width="100%" alt="DZ Lead Finder: find, score and follow up with Algerian businesses"></a>
 
-<a href="https://github.com/dia0didi18-arch/dz-lead-finder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/leads-dark.svg"><img src="assets/leads-light.svg" width="49%" alt="DZ Lead Finder: Algerian leads, AI scoring, WhatsApp pitch drafts"></picture></a>
-<a href="https://github.com/dia0didi18-arch/gta-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bot-dark.svg"><img src="assets/bot-light.svg" width="49%" alt="GTA Bot: Discord moderation, identities and economy"></picture></a>
+<a href="https://github.com/dia0didi18-arch/gta-bot"><img src="assets/bot.svg" width="100%" alt="GTA Bot: two identities per player, moderation and economy"></a>
 
-**Tools:** Python · Streamlit · pandas · SQLite · JavaScript · Node.js · discord.js
+<p align="center"><sub>Python · Streamlit · JavaScript · Node.js · discord.js · SQLite</sub></p>
